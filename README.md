@@ -1,75 +1,164 @@
 <div align="center">
-  <br /> 
-      <img src="public/readme/hero.webp" alt="Project Banner">
-   
-  <br />
 
-  <div>
-    <img src="https://img.shields.io/badge/-Next.js-black?style=for-the-badge&logoColor=white&logo=next.js&color=black"/>
-    <img src="https://img.shields.io/badge/-Better Auth-black?style=for-the-badge&logoColor=white&logo=betterauth&color=black"/>
-<img src="https://img.shields.io/badge/-Shadcn-black?style=for-the-badge&logoColor=white&logo=shadcnui&color=black"/>
-<img src="https://img.shields.io/badge/-Inngest-black?style=for-the-badge&logoColor=white&logo=inngest&color=black"/><br/>
+<img src="public/readme/hero.webp" alt="Project Banner"/>
 
-<img src="https://img.shields.io/badge/-MongoDB-black?style=for-the-badge&logoColor=white&logo=mongodb&color=00A35C"/>
-<img src="https://img.shields.io/badge/-CodeRabbit-black?style=for-the-badge&logoColor=white&logo=coderabbit&color=9146FF"/>
-<img src="https://img.shields.io/badge/-TailwindCSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=38B2AC"/>
-<img src="https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logoColor=white&logo=typescript&color=3178C6"/>
+<br/>
 
-  </div>
+<img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js"/>
+<img src="https://img.shields.io/badge/BetterAuth-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ShadcnUI-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Inngest-black?style=for-the-badge"/>
 
-  <h3 align="center">Stock Market App — Alerts, Charts, AI Insights</h3>
+<br/>
 
+<img src="https://img.shields.io/badge/MongoDB-00A35C?style=for-the-badge&logo=mongodb"/>
+<img src="https://img.shields.io/badge/CodeRabbit-9146FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript"/>
 
-## 📋 <a name="table">Table of Contents</a>
+<h2>📈 Stock Market App</h2>
+<p><b>Real-time Tracking • Smart Alerts • AI Insights</b></p>
 
-1. ✨ [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
+</div>
 
+---
 
-## <a name="introduction">✨ Introduction</a>
+## 📌 Overview
 
-AI-powered modern stock market app built with Next.js, Shadcn, Better Auth, and Inngest! Track real-time prices, set personalized alerts, explore company insights, and manage watchlists. The admin dashboard allows managing stocks, publishing news, and monitoring user activity, while event-driven workflows power automated alerts, AI-driven daily digests, earnings notifications, and sentiment analysis—perfect for devs who want a dynamic, real-time financial platform.
+This project is a **full-stack stock market platform** designed to deliver real-time data, intelligent alerts, and AI-powered insights in a clean and scalable interface.
 
-## <a name="tech-stack">⚙️ Tech Stack</a>
+It allows users to monitor stocks, build personalized watchlists, and receive automated notifications — while an integrated admin panel handles stock management, news publishing, and user analytics.
 
-- **[Better Auth](https://www.better-auth.com/)** is a framework-agnostic authentication and authorization library for TypeScript. It provides built-in support for email/password login, social sign-on (Google, GitHub, Apple, and more), and multi-factor authentication, simplifying user authentication and account management.
+The system leverages **event-driven architecture** to ensure fast, reliable, and automated workflows across the application.
 
-- **[CodeRabbit](https://jsm.dev/stocks-coderabbit)** is an AI-powered code review assistant that integrates with GitHub. It helps developers catch bugs, enforce best practices, and maintain consistent code quality across pull requests, reducing manual review effort and speeding up the development workflow.
+---
 
+## ⚙️ Tech Stack
 
-- **[Finnhub](https://finnhub.io/)** is a real-time financial data API that provides stock, forex, and cryptocurrency market data. It offers developers access to fundamental data, economic indicators, and news, making it useful for building trading apps, dashboards, and financial analysis tools.
+### 🧠 Core Technologies
+- **Next.js** – Full-stack React framework for high-performance apps  
+- **TypeScript** – Ensures type safety and maintainability  
+- **Tailwind CSS** – Rapid UI development with utility-first styling  
+- **Shadcn UI** – Clean, reusable component system  
 
-- **[Inngest](https://jsm.dev/stocks-inngest)** is a platform for event-driven workflows and background jobs. It allows developers to build reliable, scalable automated processes such as real-time alerts, notifications, and AI-powered workflows.
+### 🔐 Authentication & Security
+- **Better Auth**
+  - Email/password login  
+  - Social authentication  
+  - Multi-factor support  
 
-- **[MongoDB](https://www.mongodb.com/)** is a flexible, high-performance NoSQL database. It stores data in JSON-like documents, supports dynamic schemas, and provides robust features for scalability, replication, and querying.
+### 📊 Data & APIs
+- **Finnhub API**
+  - Real-time stock & market data  
+  - Financial metrics & news  
 
-- **[Nodemailer](https://nodemailer.com/)** is a Node.js library for sending emails easily. It supports various transport methods such as SMTP, OAuth2, and third-party services, making it a reliable tool for handling transactional emails, notifications, and contact forms in applications.
+### ⚡ Backend & Automation
+- **Inngest**
+  - Event-driven workflows  
+  - Background jobs  
+  - Alert automation  
 
-- **[Next.js](https://nextjs.org/docs)** is a powerful React framework for building full-stack web applications. It provides server-side rendering, static site generation, and API routes, allowing developers to create optimized and scalable apps quickly.
+### 🗄️ Database
+- **MongoDB**
+  - Flexible schema design  
+  - Scalable data storage  
 
-- **[Shadcn](https://ui.shadcn.com/docs)** is an open-source library of fully customizable, accessible React components. It helps teams rapidly build consistent, visually appealing UIs while allowing full control over design and layout.
+### 📬 Communication
+- **Nodemailer**
+  - Email alerts  
+  - Notification system  
 
-- **[TailwindCSS](https://tailwindcss.com/)** is a utility-first CSS framework that allows developers to build custom, responsive designs quickly without leaving their HTML. It provides pre-defined classes for layout, typography, colors, and more.
+### 🤖 Developer Experience
+- **CodeRabbit**
+  - AI-powered code reviews  
+  - Maintains clean and consistent codebase  
 
-- **[TypeScript](https://www.typescriptlang.org/)** is a statically typed superset of JavaScript that improves code quality, tooling, and error detection. It is ideal for building large-scale applications and enhances maintainability.
+---
 
-## <a name="features">🔋 Features</a>
+## 🚀 Key Features
 
-👉 **Stock Dashboard**: Track real-time stock prices with interactive line and candlestick charts, including historical data, and filter stocks by industry, performance, or market cap.
+### 📊 Live Stock Dashboard
+- Real-time stock price updates  
+- Interactive charts (line & candlestick)  
+- Historical performance tracking  
+- Filtering by sector, performance, and market cap  
 
-👉 **Powerful Search**: Quickly find the best stocks with an intelligent search system that helps you navigate through Signalist.
+---
 
-👉 **Watchlist & Alerts**: Create a personalized watchlist, set alert thresholds for price changes or volume spikes, and receive instant email notifications to stay on top of the market.
+### 🔍 Smart Search
+- Fast and intuitive stock lookup  
+- Optimized for quick navigation across large datasets  
 
-👉 **Company Insights**: Explore detailed financial data such as PE ratio, EPS, revenue, recent news, filings, analyst ratings, and sentiment scores for informed decision-making.
+---
 
-👉 **Real-Time Workflows**: Powered by **Inngest**, automate event-driven processes like price updates, alert scheduling, automated reporting, and AI-driven insights.
+### ⭐ Watchlist & Alerts
+- Create and manage custom watchlists  
+- Set price or volume-based alerts  
+- Instant email notifications  
 
-👉 **AI-Powered Alerts & Summaries**: Generate personalized market summaries, daily digests, and earnings report notifications, helping users track performance and make data-driven decisions.
+---
 
-👉 **Customizable Notifications**: Fine-tune alerts and notifications based on user watchlists and preferences for a highly personalized experience.
+### 🏢 Company Insights
+- Financial indicators (PE ratio, EPS, revenue)  
+- Latest company news & updates  
+- Analyst ratings and sentiment analysis  
 
-👉 **Analytics & Insights**: Gain insights into user behavior, stock trends, and engagement metrics, enabling smarter business and trading decisions.
+---
 
-And many more, including code architecture and reusability.
+### ⚡ Automated Workflows
+- Event-driven system powered by Inngest  
+- Handles:
+  - Price tracking  
+  - Alert triggers  
+  - Scheduled reports  
+
+---
+
+### 🤖 AI-Powered Intelligence
+- Daily market summaries  
+- Personalized insights  
+- Earnings notifications  
+- Sentiment-based recommendations  
+
+---
+
+### 🔔 Custom Notifications
+- Fully configurable alert system  
+- Tailored to user preferences and activity  
+
+---
+
+### 📈 Analytics
+- Track user engagement  
+- Monitor stock trends  
+- Gain insights for better decision-making  
+
+---
+
+## 🧩 System Highlights
+
+- Modular and scalable architecture  
+- Reusable components and clean code structure  
+- Optimized performance for real-time operations  
+- Developer-friendly setup and extensibility  
+
+---
+
+## 🛠️ Future Improvements
+
+- 📱 Mobile responsiveness enhancements  
+- 📊 Advanced technical indicators  
+- 🧠 More powerful AI predictions  
+- 🌍 Multi-market support  
+
+---
+
+## ⭐ Why This Project?
+
+This project demonstrates:
+- Full-stack development skills  
+- Real-time system design  
+- Event-driven architecture  
+- Integration of AI into production workflows  
+
+---
